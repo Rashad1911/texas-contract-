@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:33:23.576901-06:00",
+ "generated_at": "2026-12-02T02:19:09.480504-06:00",
  "leads": [
   {
    "holder": "SENECA FEDERAL SOLUTIONS, LLC",
@@ -28,6 +28,19 @@
    "source": "SAM.gov award notice"
   },
   {
+   "holder": "ALOLO LOGISTICS LLC",
+   "title": "S201--NTX Fisher House Housekeeping Service",
+   "vehicle": "Contract award",
+   "agency": "Veterans Affairs, Department Of",
+   "naics": "561720",
+   "amount": 897527.52,
+   "award_date": "2026-11-30",
+   "contract_number": "36C25727P0051",
+   "city": "",
+   "url": "https://sam.gov/workspace/contract/opp/50d2b8213419412ca4cb17d729e964f2/view",
+   "source": "SAM.gov award notice"
+  },
+  {
    "holder": "M.G.M. COMPUTER SYSTEM INC.",
    "title": "J035-- Patient Elopement Installation Upgrade",
    "vehicle": "Contract award",
@@ -41,16 +54,16 @@
    "source": "SAM.gov award notice"
   },
   {
-   "holder": "DOUBLE BRONZE STAR MARKETING AND CONSULTING, INC",
-   "title": "S207--Amarillo Pest Management",
+   "holder": "CDS SERVICES INC",
+   "title": "S207--Integrated Pest Management Services",
    "vehicle": "Contract award",
    "agency": "Veterans Affairs, Department Of",
    "naics": "561710",
-   "amount": 547020.0,
-   "award_date": "2026-11-18",
-   "contract_number": "36C25727P0018",
+   "amount": 326240.0,
+   "award_date": "2026-11-30",
+   "contract_number": "36C25727P0066",
    "city": "",
-   "url": "https://sam.gov/workspace/contract/opp/4da05c4c0eae4b779adc91edd99f80af/view",
+   "url": "https://sam.gov/workspace/contract/opp/c1e47a6c105a492d912f176875bcf21b/view",
    "source": "SAM.gov award notice"
   }
  ]

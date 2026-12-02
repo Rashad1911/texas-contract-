@@ -547,7 +547,7 @@ categories:
     source: known adjacent line
     seen_titles:
     - RFP Interpretation and Translation Services
-    last_seen: '2026-11-28'
+    last_seen: '2026-12-02'
   life_safety:
     label: Life Safety
     keywords:
@@ -713,4 +713,60 @@ categories:
     - RFP - Satellite and Cable Television Service Provider for Harris County Sheriff's
       Office
     - Food Services for Sheriff's Office
-    last_seen: '2026-11-28'
+    last_seen: '2026-12-02'
+  united_states:
+    label: United States
+    keywords:
+    - united states
+    naics: []
+    startup: medium
+    outsource: medium
+    margin: medium
+    licenses: []
+    subcontractor: Qualified united states provider
+    related: []
+    first_seen: '2026-12-02'
+    times_seen: 2
+    examples:
+    - 'Notice of Intent to Sole Source: United States Army Continuing Education System
+      (ACES) Centralized Education Support Services in support of Headquarters, Army
+      Installation Management Command (HQ IMCOM)'
+    - UNITED STATES ARMY RESERVE HOLISTIC HEALTH AND FITNESS (H2F) PERFORMANCE TEAM
+      SERVICES
+    approved: true
+    source: recurring phrase
+    seen_titles:
+    - 'Notice of Intent to Sole Source: United States Army Continuing Education System
+      (ACES) Centralized Education Support Services in support of Headquarters, Army
+      Installation Management Command (HQ IMCOM)'
+    - UNITED STATES ARMY RESERVE HOLISTIC HEALTH AND FITNESS (H2F) PERFORMANCE TEAM
+      SERVICES
+    last_seen: '2026-12-02'
+  states_army:
+    label: States Army
+    keywords:
+    - states army
+    naics: []
+    startup: medium
+    outsource: medium
+    margin: medium
+    licenses: []
+    subcontractor: Qualified states army provider
+    related: []
+    first_seen: '2026-12-02'
+    times_seen: 2
+    examples:
+    - 'Notice of Intent to Sole Source: United States Army Continuing Education System
+      (ACES) Centralized Education Support Services in support of Headquarters, Army
+      Installation Management Command (HQ IMCOM)'
+    - UNITED STATES ARMY RESERVE HOLISTIC HEALTH AND FITNESS (H2F) PERFORMANCE TEAM
+      SERVICES
+    approved: true
+    source: recurring phrase
+    seen_titles:
+    - 'Notice of Intent to Sole Source: United States Army Continuing Education System
+      (ACES) Centralized Education Support Services in support of Headquarters, Army
+      Installation Management Command (HQ IMCOM)'
+    - UNITED STATES ARMY RESERVE HOLISTIC HEALTH AND FITNESS (H2F) PERFORMANCE TEAM
+      SERVICES
+    last_seen: '2026-12-02'
