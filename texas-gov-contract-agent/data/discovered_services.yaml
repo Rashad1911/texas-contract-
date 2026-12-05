@@ -713,7 +713,7 @@ categories:
     - RFP - Satellite and Cable Television Service Provider for Harris County Sheriff's
       Office
     - Food Services for Sheriff's Office
-    last_seen: '2026-12-02'
+    last_seen: '2026-12-05'
   united_states:
     label: United States
     keywords:
@@ -770,3 +770,91 @@ categories:
     - UNITED STATES ARMY RESERVE HOLISTIC HEALTH AND FITNESS (H2F) PERFORMANCE TEAM
       SERVICES
     last_seen: '2026-12-02'
+  administration_lease:
+    label: Administration Lease
+    keywords:
+    - administration lease
+    naics: []
+    startup: medium
+    outsource: medium
+    margin: medium
+    licenses: []
+    subcontractor: Qualified administration lease provider
+    related: []
+    first_seen: '2026-12-05'
+    times_seen: 2
+    examples:
+    - 'General Services Administration Lease: Office Space Cotulla, Texas'
+    - 'General Services Administration Lease: Office Space Tulsa, Oklahoma'
+    approved: true
+    source: recurring phrase
+    seen_titles:
+    - 'General Services Administration Lease: Office Space Cotulla, Texas'
+    - 'General Services Administration Lease: Office Space Tulsa, Oklahoma'
+    last_seen: '2026-12-05'
+  lease_office:
+    label: Lease Office
+    keywords:
+    - lease office
+    naics: []
+    startup: medium
+    outsource: medium
+    margin: medium
+    licenses: []
+    subcontractor: Qualified lease office provider
+    related: []
+    first_seen: '2026-12-05'
+    times_seen: 2
+    examples:
+    - 'General Services Administration Lease: Office Space Cotulla, Texas'
+    - 'General Services Administration Lease: Office Space Tulsa, Oklahoma'
+    approved: true
+    source: recurring phrase
+    seen_titles:
+    - 'General Services Administration Lease: Office Space Cotulla, Texas'
+    - 'General Services Administration Lease: Office Space Tulsa, Oklahoma'
+    last_seen: '2026-12-05'
+  office_space:
+    label: Office Space
+    keywords:
+    - office space
+    naics: []
+    startup: medium
+    outsource: medium
+    margin: medium
+    licenses: []
+    subcontractor: Qualified office space provider
+    related: []
+    first_seen: '2026-12-05'
+    times_seen: 2
+    examples:
+    - 'General Services Administration Lease: Office Space Cotulla, Texas'
+    - 'General Services Administration Lease: Office Space Tulsa, Oklahoma'
+    approved: true
+    source: recurring phrase
+    seen_titles:
+    - 'General Services Administration Lease: Office Space Cotulla, Texas'
+    - 'General Services Administration Lease: Office Space Tulsa, Oklahoma'
+    last_seen: '2026-12-05'
+  harris_health:
+    label: Harris Health
+    keywords:
+    - harris health
+    naics: []
+    startup: medium
+    outsource: medium
+    margin: medium
+    licenses: []
+    subcontractor: Qualified harris health provider
+    related: []
+    first_seen: '2026-12-05'
+    times_seen: 2
+    examples:
+    - ITB - Lawn Care Services at ACS Clinics of Harris Health
+    - RSO - Medication Tray and Crash Cart Management Solution for Harris Health
+    approved: true
+    source: recurring phrase
+    seen_titles:
+    - ITB - Lawn Care Services at ACS Clinics of Harris Health
+    - RSO - Medication Tray and Crash Cart Management Solution for Harris Health
+    last_seen: '2026-12-05'
