@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:59:17.312948-06:00",
+ "generated_at": "2026-12-08T16:07:28.810146-06:00",
  "leads": [
   {
    "holder": "ALOLO LOGISTICS LLC",
@@ -25,6 +25,19 @@
    "contract_number": "36C78627D0015",
    "city": "San Antonio",
    "url": "https://sam.gov/workspace/contract/opp/880bdea812b74d1cadaf6f3a29d84f06/view",
+   "source": "SAM.gov award notice"
+  },
+  {
+   "holder": "L1 ENTERPRISES INCORPORATED",
+   "title": "Custom Surgical Packs IDIQ delivery order",
+   "vehicle": "IDIQ contract",
+   "agency": "Veterans Affairs, Department Of",
+   "naics": "339113",
+   "amount": 407657.4,
+   "award_date": "2026-12-07",
+   "contract_number": "36C25725D0081",
+   "city": "San Antonio",
+   "url": "https://sam.gov/workspace/contract/opp/1da56672304c4cc5971a353d743c0a6d/view",
    "source": "SAM.gov award notice"
   },
   {

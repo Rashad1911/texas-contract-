@@ -713,7 +713,7 @@ categories:
     - RFP - Satellite and Cable Television Service Provider for Harris County Sheriff's
       Office
     - Food Services for Sheriff's Office
-    last_seen: '2026-12-05'
+    last_seen: '2026-12-08'
   united_states:
     label: United States
     keywords:
@@ -858,3 +858,25 @@ categories:
     - ITB - Lawn Care Services at ACS Clinics of Harris Health
     - RSO - Medication Tray and Crash Cart Management Solution for Harris Health
     last_seen: '2026-12-05'
+  library_internet:
+    label: Library Internet
+    keywords:
+    - library internet
+    naics: []
+    startup: medium
+    outsource: medium
+    margin: medium
+    licenses: []
+    subcontractor: Qualified library internet provider
+    related: []
+    first_seen: '2026-12-08'
+    times_seen: 2
+    examples:
+    - JBSA Lackland Library Internet Services
+    - JBSA Randolph Library Internet Services
+    approved: true
+    source: recurring phrase
+    seen_titles:
+    - JBSA Lackland Library Internet Services
+    - JBSA Randolph Library Internet Services
+    last_seen: '2026-12-08'
