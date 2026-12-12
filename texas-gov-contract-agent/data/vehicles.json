@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:07:28.810146-06:00",
+ "generated_at": "2026-12-11T21:48:18.939142-06:00",
  "leads": [
   {
    "holder": "ALOLO LOGISTICS LLC",
@@ -38,19 +38,6 @@
    "contract_number": "36C25725D0081",
    "city": "San Antonio",
    "url": "https://sam.gov/workspace/contract/opp/1da56672304c4cc5971a353d743c0a6d/view",
-   "source": "SAM.gov award notice"
-  },
-  {
-   "holder": "CDS SERVICES INC",
-   "title": "S207--Integrated Pest Management Services",
-   "vehicle": "Contract award",
-   "agency": "Veterans Affairs, Department Of",
-   "naics": "561710",
-   "amount": 326240.0,
-   "award_date": "2026-11-30",
-   "contract_number": "36C25727P0066",
-   "city": "",
-   "url": "https://sam.gov/workspace/contract/opp/c1e47a6c105a492d912f176875bcf21b/view",
    "source": "SAM.gov award notice"
   }
  ]

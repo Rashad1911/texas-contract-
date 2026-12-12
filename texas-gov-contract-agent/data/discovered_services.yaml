@@ -540,14 +540,16 @@ categories:
     subcontractor: Qualified interpretation & translation provider
     related: []
     first_seen: '2026-11-06'
-    times_seen: 1
+    times_seen: 2
     examples:
     - RFP Interpretation and Translation Services
-    approved: false
+    - Translation Services BPA - IAAFA
+    approved: true
     source: known adjacent line
     seen_titles:
     - RFP Interpretation and Translation Services
-    last_seen: '2026-12-02'
+    - Translation Services BPA - IAAFA
+    last_seen: '2026-12-11'
   life_safety:
     label: Life Safety
     keywords:
@@ -713,7 +715,7 @@ categories:
     - RFP - Satellite and Cable Television Service Provider for Harris County Sheriff's
       Office
     - Food Services for Sheriff's Office
-    last_seen: '2026-12-08'
+    last_seen: '2026-12-11'
   united_states:
     label: United States
     keywords:
