@@ -1,32 +1,6 @@
 {
- "generated_at": "2026-12-11T21:48:18.939142-06:00",
+ "generated_at": "2026-12-15T02:04:23.047963-06:00",
  "leads": [
-  {
-   "holder": "ALOLO LOGISTICS LLC",
-   "title": "S201--NTX Fisher House Housekeeping Service",
-   "vehicle": "Contract award",
-   "agency": "Veterans Affairs, Department Of",
-   "naics": "561720",
-   "amount": 897527.52,
-   "award_date": "2026-11-30",
-   "contract_number": "36C25727P0051",
-   "city": "",
-   "url": "https://sam.gov/workspace/contract/opp/50d2b8213419412ca4cb17d729e964f2/view",
-   "source": "SAM.gov award notice"
-  },
-  {
-   "holder": "LEGACY ROCK CORPORATION",
-   "title": "Sod Delivery and Installation Services, Ft Sam Houston National Cemetery",
-   "vehicle": "Contract award",
-   "agency": "Veterans Affairs, Department Of",
-   "naics": "561730",
-   "amount": 482880.0,
-   "award_date": "2026-12-03",
-   "contract_number": "36C78627D0015",
-   "city": "San Antonio",
-   "url": "https://sam.gov/workspace/contract/opp/880bdea812b74d1cadaf6f3a29d84f06/view",
-   "source": "SAM.gov award notice"
-  },
   {
    "holder": "L1 ENTERPRISES INCORPORATED",
    "title": "Custom Surgical Packs IDIQ delivery order",
