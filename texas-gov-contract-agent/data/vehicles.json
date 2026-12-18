@@ -1,17 +1,30 @@
 {
- "generated_at": "2026-12-15T02:04:23.047963-06:00",
+ "generated_at": "2026-12-18T10:31:01.901380-06:00",
  "leads": [
   {
-   "holder": "L1 ENTERPRISES INCORPORATED",
-   "title": "Custom Surgical Packs IDIQ delivery order",
+   "holder": "DENTRUST DENTAL TEXAS, P.C.",
+   "title": "Texas Army National Guard: Mobile Medical and Dental Readiness Services- IDIQ",
    "vehicle": "IDIQ contract",
-   "agency": "Veterans Affairs, Department Of",
-   "naics": "339113",
-   "amount": 407657.4,
-   "award_date": "2026-12-07",
-   "contract_number": "36C25725D0081",
-   "city": "San Antonio",
-   "url": "https://sam.gov/workspace/contract/opp/1da56672304c4cc5971a353d743c0a6d/view",
+   "agency": "Dept Of Defense",
+   "naics": "621498",
+   "amount": 8748499.8,
+   "award_date": "2026-12-15",
+   "contract_number": "W912L127DA001",
+   "city": "",
+   "url": "https://sam.gov/workspace/contract/opp/584fa1d7d05c45d5b0caf21378d43efa/view",
+   "source": "SAM.gov award notice"
+  },
+  {
+   "holder": "GLISTENING SPACES INC",
+   "title": "Janitorial Contract Eagle Pass, TX",
+   "vehicle": "Contract award",
+   "agency": "Dept Of Defense",
+   "naics": "561720",
+   "amount": 58626.0,
+   "award_date": "2026-12-17T00:00:00-05:00",
+   "contract_number": "W9126G27PA003",
+   "city": "",
+   "url": "https://sam.gov/workspace/contract/opp/07bacb2ade8d4cf59799fc3a01255fa6/view",
    "source": "SAM.gov award notice"
   }
  ]

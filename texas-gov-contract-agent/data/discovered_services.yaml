@@ -715,7 +715,7 @@ categories:
     - RFP - Satellite and Cable Television Service Provider for Harris County Sheriff's
       Office
     - Food Services for Sheriff's Office
-    last_seen: '2026-12-15'
+    last_seen: '2026-12-18'
   united_states:
     label: United States
     keywords:
@@ -882,3 +882,26 @@ categories:
     - JBSA Lackland Library Internet Services
     - JBSA Randolph Library Internet Services
     last_seen: '2026-12-08'
+  litter_abatement:
+    label: Litter pickup & right-of-way cleanup
+    keywords:
+    - litter
+    - right-of-way cleanup
+    - illegal dumping
+    - encampment cleanup
+    naics: []
+    startup: low
+    outsource: high
+    margin: medium
+    licenses: []
+    subcontractor: Qualified litter pickup & right-of-way cleanup provider
+    related: []
+    first_seen: '2026-12-18'
+    times_seen: 1
+    examples:
+    - Litter Maintenance and Trash Removal Services
+    approved: false
+    source: known adjacent line
+    seen_titles:
+    - Litter Maintenance and Trash Removal Services
+    last_seen: '2026-12-18'
